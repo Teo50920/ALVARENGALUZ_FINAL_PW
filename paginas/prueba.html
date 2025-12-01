@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Prueba - Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="page">
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<main class="container">
+  <h1 class="form-title">PRUEBA DE INFORMÁTICA</h1>
+
+  <form id="formExamen" class="formulario">
+    <label for="nombre">Nombre y Apellido</label>
+    <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+
+    <div class="pregunta">
+      <p>1. ¿Cuál es el lenguaje de programación más usado?</p>
+      <label><input type="radio" name="q1" value="Python" required> A Python</label>
+      <label><input type="radio" name="q1" value="Java"> B Java</label>
+      <label><input type="radio" name="q1" value="C++"> C C++</label>
+      <label><input type="radio" name="q1" value="Ruby"> D Ruby</label>
+    </div>
+
+    <div class="pregunta">
+      <p>2. ¿El hardware es la parte física de un computador?</p>
+      <label><input type="radio" name="q2" value="Verdadero" required> Verdadero</label>
+      <label><input type="radio" name="q2" value="Falso"> Falso</label>
+    </div>
+
+    <div class="pregunta">
+      <p>3. ¿Qué es HTML?</p>
+      <label class="sub">Respuesta corta</label>
+      <input type="text" name="q3" placeholder="Respuesta corta">
+    </div>
+
+    <div class="pregunta">
+      <p>4. ¿Qué significa CPU?</p>
+      <label><input type="radio" name="q4" value="Central Process Unit" required> Central Process Unit</label>
+      <label><input type="radio" name="q4" value="Control Program Unit"> Control Program Unit</label>
+      <label><input type="radio" name="q4" value="Computer Processing Unit"> Computer Processing Unit</label>
+      <label><input type="radio" name="q4" value="Central Processing Unit"> Central Processing Unit</label>
+    </div>
+
+    <div class="pregunta">
+      <p>5. ¿El sistema operativo es un software?</p>
+      <label><input type="radio" name="q5" value="Verdadero" required> Verdadero</label>
+      <label><input type="radio" name="q5" value="Falso"> Falso</label>
+    </div>
+
+    <button type="submit" class="btn gradient">ENVIAR</button>
+  </form>
+
+  <div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="../js/formulario_prueba.js"></script>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

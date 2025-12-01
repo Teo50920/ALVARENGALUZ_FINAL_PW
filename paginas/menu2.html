@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Menú 2 - Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<h1>Menú Estilo Neón - Luz Alvarenga</h1>
+
+<div class="dropdown-neon">
+    <button>Secciones Comentarios y Noticias</button>
+    <div class="dropdown-neon-content">
+        <a href="comentarios.html">Comentarios</a>
+        <a href="noticias.html">Noticias</a>
+        <a href="redsocial.html">Red Social</a>
+    </div>
+</div>
+
+<div>
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<script>
+const dropdown2 = document.querySelector('.dropdown-neon');
+const btn2 = dropdown2.querySelector('button');
+const content2 = dropdown2.querySelector('.dropdown-neon-content');
+content2.style.display = 'none';
+
+btn2.addEventListener('click', () => {
+    content2.style.display = content2.style.display === 'grid' ? 'none' : 'grid';
+});
+
+// Cierra el dropdown al hacer click fuera
+window.addEventListener('click', e => {
+    if (!dropdown2.contains(e.target)) content2.style.display = 'none';
+});
+</script>
+<style>
+body {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    background: #0a0a0a;
+    color: #0ff;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 2rem;
+    text-shadow: 0 0 10px #0ff, 0 0 20px #00ffaa, 0 0 30px #00ff77;
+    letter-spacing: 1px;
+}
+
+.dropdown-neon {
+    display: inline-block;
+    margin: 30px 20px;
+}
+
+.dropdown-neon button {
+    background: linear-gradient(135deg, #00fff7, #00b8ff);
+    color: #000;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-shadow: 0 0 6px #0ff;
+    box-shadow: 0 0 15px #0ff, 0 0 30px #00ff77, 0 0 45px #00f;
+    transition: all 0.3s ease;
+}
+.dropdown-neon button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 20px #0ff, 0 0 40px #00ff77, 0 0 60px #00f;
+}
+
+.dropdown-neon-content {
+    display: none;
+    margin-top: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.dropdown-neon-content a {
+    display: block;
+    width: 180px;
+    padding: 15px;
+    background: #111;
+    color: #0ff;
+    text-decoration: none;
+    border-radius: 12px;
+    text-shadow: 0 0 6px #0ff;
+    box-shadow: 0 0 10px #0ff;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.dropdown-neon-content a:hover {
+    background: #0ff;
+    color: #000;
+    transform: translateY(-5px) scale(1.05);
+    text-shadow: 0 0 0 #000;
+    box-shadow: 0 0 20px #0ff, 0 0 40px #00ffaa;
+}
+
+.btn-inicio {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 28px;
+    background: #0ff;
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.btn-inicio:hover {
+    background: #00ffaa;
+    color: #000;
+    transform: translateY(-3px);
+}
+</style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

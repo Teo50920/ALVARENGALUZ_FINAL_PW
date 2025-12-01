@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Noticias • Luz Alvarenga</title>
+  <meta name="author" content="Luz Alvarenga">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<header class="site-header">
+  <div class="brand">
+    <a href="../index.html" class="logo">Social</a>
+    <span class="owner">Luz Alvarenga</span>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Noticias</h1>
+  <p class="lead">Tres noticias destacadas con sistema de “me gusta”.</p>
+
+  <section class="news-list">
+
+    <article class="news-card" data-id="news-1">
+      <img src="https://uneg.edu.mx/wp-content/uploads/2022/12/13-min.jpg" alt="Tecnología y Educación">
+      <h3>Tecnología y Educación</h3>
+      <p class="date">📅 28 de noviembre, 2025</p>
+      <p>Iniciativas locales integran herramientas digitales en la enseñanza primaria.</p>
+      <button class="like-btn" data-key="news-1">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+    <article class="news-card" data-id="news-2">
+      <img src="https://www.fundacionaquae.org/wp-content/uploads/2015/06/naturaleza.jpg" alt="Medio Ambiente">
+      <h3>Medio Ambiente</h3>
+      <p class="date">📅 27 de noviembre, 2025</p>
+      <p>Proyectos comunitarios impulsan la reforestación urbana y educación ambiental.</p>
+      <button class="like-btn" data-key="news-2">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+    <article class="news-card" data-id="news-3">
+      <img src="https://revistatuk.com/wp-content/uploads/2023/04/cultura-comunitaria.jpg" alt="Cultura y Comunidad">
+      <h3>Cultura y Comunidad</h3>
+      <p class="date">📅 26 de noviembre, 2025</p>
+      <p>Una feria cultural propone actividades gratuitas y apoyo a artistas locales.</p>
+      <button class="like-btn" data-key="news-3">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="yearNoticias"></span> Luz Alvarenga — Noticias</p>
+</footer>
+
+<div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+</div>
+
+<script src="../js/apis.js"></script>
+
+<style>
+    body { 
+      font-family: 'Poppins', sans-serif; 
+      background: #f6f7f9; 
+      color: #0f172a; 
+      margin: 0; 
+      padding: 0; 
+    }
+
+    .site-header {
+      background: #2b6ef6;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    .site-header .brand .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    .site-header .brand .owner {
+      font-weight: 400;
+      font-size: 1rem;
+      color: #e0e0e0;
+    }
+
+    main.container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #6b7280;
+      margin-bottom: 30px;
+    }
+
+    .news-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .news-card {
+      background: #ffffffd9;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .news-card h3 {
+      font-size: 1.3rem;
+      margin: 15px;
+      color: #2b6ef6;
+    }
+
+    .news-card p {
+      flex: 1;
+      margin: 0 15px 15px 15px;
+      color: #0f172a;
+    }
+
+    .news-card .date {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin: 0 15px 10px 15px;
+    }
+
+    .like-btn {
+      margin: 0 15px 15px 15px;
+      padding: 8px 15px;
+      background: #2b6ef6;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .like-btn:hover {
+      background: #1e4fc1;
+      transform: scale(1.05);
+    }
+
+    .like-btn .count {
+      margin-left: 6px;
+      font-weight: 700;
+    }
+
+    footer.site-footer {
+      background: #2b6ef6;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    .volver {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .btn.ghost {
+      display: inline-block;
+      padding: 12px 25px;
+      background: transparent;
+      border: 2px solid #2b6ef6;
+      color: #2b6ef6;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn.ghost:hover {
+      background: #2b6ef6;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+  </style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

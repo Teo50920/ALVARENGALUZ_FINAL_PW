@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Banco - Miembros</title>
+<link rel="stylesheet" href="../css/estilos.css">
+
+</head>
+
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<h1>Miembros del Banco - Luz Alvarenga</h1>
+
+<div class="members-list">
+
+    <!-- Miembro 1 -->
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=12">
+        <h3>Juan Pérez</h3>
+        <p>Cuenta: 00123</p>
+        <p>Saldo: ₲1.500.000</p>
+    </div>
+
+    <!-- Miembro 2 -->
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=25">
+        <h3>María López</h3>
+        <p>Cuenta: 00124</p>
+        <p>Saldo: ₲2.300.000</p>
+    </div>
+
+    <!-- Miembro 3 -->
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=45">
+        <h3>Carlos Gómez</h3>
+        <p>Cuenta: 00125</p>
+        <p>Saldo: ₲980.000</p>
+    </div>
+
+    <!-- NUEVOS MIEMBROS ELEGANTES -->
+
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=19">
+        <h3>Laura Martínez</h3>
+        <p>Cuenta: 00126</p>
+        <p>Saldo: ₲3.750.000</p>
+    </div>
+
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=32">
+        <h3>Diego Ramírez</h3>
+        <p>Cuenta: 00127</p>
+        <p>Saldo: ₲1.120.000</p>
+    </div>
+
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=67">
+        <h3>Sofía Duarte</h3>
+        <p>Cuenta: 00128</p>
+        <p>Saldo: ₲4.560.000</p>
+    </div>
+
+    <div class="member-card">
+        <img src="https://i.pravatar.cc/150?img=68">
+        <h3>Fernando Rivas</h3>
+        <p>Cuenta: 00129</p>
+        <p>Saldo: ₲2.000.000</p>
+    </div>
+
+</div>
+
+<div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+</div>
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0a0a0f, #141421);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* TÍTULO */
+h1 {
+    margin-top: 20px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+    color: #aab4ff;
+}
+
+/* CONTENEDOR DE MIEMBROS */
+.members-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+    padding: 10px;
+}
+
+/* TARJETA */
+.member-card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px 20px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    transition: transform .25s, box-shadow .25s;
+}
+
+.member-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(120,120,255,0.4);
+}
+
+/* FOTO */
+.member-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border: 3px solid rgba(255,255,255,0.15);
+}
+
+/* NOMBRE */
+.member-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #dcdcff;
+}
+
+/* CAMPOS */
+.member-card p {
+    margin: 4px 0;
+    color: #c6c6d9;
+    font-size: 0.9rem;
+}
+
+/* BOTÓN VOLVER */
+.volver {
+    margin-top: 25px;
+}
+
+.volver a {
+    text-decoration: none;
+    color: #fff;
+    background: #6c5ce7;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.volver a:hover {
+    background: #4834d4;
+}
+
+</style>
+<script>
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+
+</body>
+</html>

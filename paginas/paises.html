@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>API Países — TP APIs</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<header class="header">
+    <h1>🌎 Información de Países</h1>
+    <p>Buscar datos oficiales de cualquier país.</p>
+</header>
+
+<main class="container">
+    <div class="card">
+        <input id="inputPais" type="text" placeholder="Ej: Paraguay, Argentina, Brasil…">
+        <button onclick="buscarPais()">Buscar País</button>
+    </div>
+
+    <div id="paisResultado" class="result-card"></div>
+</main>
+
+<script src="../js/apis.js"></script>
+<div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+  </div>
+<style>
+.container { font-family:'Poppins',sans-serif; display:flex; flex-direction:column; align-items:center; padding:20px; min-height:100vh; background:#111; color:#fff; }
+.card { background:rgba(255,255,255,0.05); padding:20px; border-radius:12px; width:100%; max-width:450px; margin-top:20px; box-shadow:0 8px 20px rgba(0,0,0,0.5); display:flex; gap:10px; flex-direction:column; }
+.card input { padding:10px; border-radius:8px; border:none; width:100%; }
+.card button { padding:10px; border-radius:8px; border:none; background:#6c5ce7; color:#fff; cursor:pointer; transition:0.3s; }
+.card button:hover { background:#4834d4; }
+.result-card .card { margin-top:20px; padding:15px; background:rgba(255,255,255,0.1); border-radius:12px; }
+.result-card img { width:100px; border-radius:8px; margin-bottom:10px; }
+</style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Clima — Luz Alvarenga</title>
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="../css/estilos.css" />
+</head>
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<div class="page">
+  <div class="glass">
+    <a href="../index.html" class="btn" style="float:right; margin-top:-8px;">🏠 Inicio</a>
+    <h2>Clima (Ciudades de Paraguay)</h2>
+    <p style="color:var(--muted); margin-top:6px;">Ingresa una ciudad de Paraguay. Tildes serán removidas automáticamente.</p>
+
+    <div class="field-row">
+      <input type="text" id="ciudad" placeholder="Ej: Asuncion, San Lorenzo, Encarnacion" />
+      <button class="btn" onclick="buscarClima()">🔎 Buscar</button>
+    </div>
+
+    <div id="resultado" class="result"></div>
+  </div>
+</div>
+
+<script src="../js/apis.js"></script>
+<style>
+.page { 
+    font-family:'Poppins',sans-serif; 
+    background:#111; 
+    color:#fff; 
+    min-height:100vh; 
+    display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    padding:20px; 
+}
+.glass { 
+    background:rgba(255,255,255,0.05); 
+    padding:25px; 
+    border-radius:15px; 
+    width:100%; 
+    max-width:500px; 
+    box-shadow:0 8px 20px rgba(0,0,0,0.5); 
+}
+.field-row { display:flex; gap:10px; margin-top:15px; }
+.field-row input { flex:1; padding:10px; border-radius:8px; border:none; }
+.field-row button { padding:10px 15px; border:none; border-radius:8px; background:#6c5ce7; color:#fff; cursor:pointer; transition:0.3s; }
+.field-row button:hover { background:#4834d4; }
+.result .card { background:rgba(255,255,255,0.1); padding:15px; border-radius:12px; margin-top:15px; }
+</style>
+<script>
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+
+</body>
+</html>

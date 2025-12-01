@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Banco - Tabla de Transacciones</title>
+<link rel="stylesheet" href="../css/estilos.css">
+
+</head>
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<h1>Tabla de Transacciones - Luz Alvarenga</h1>
+
+<div class="table-wrapper">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Monto</th>
+                <th>Tipo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>2025-11-01</td><td>Juan Pérez</td><td>₲500.000</td><td>Depósito</td></tr>
+            <tr><td>2</td><td>2025-11-02</td><td>María López</td><td>₲350.000</td><td>Retiro</td></tr>
+            <tr><td>3</td><td>2025-11-03</td><td>Carlos Gómez</td><td>₲1.200.000</td><td>Depósito</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<div>
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+/* Wrapper que evita el fondo negro al costado */
+.table-wrapper {
+    margin-top: 25px;
+    overflow-x: auto;
+    padding: 10px;
+    border-radius: 14px;
+    background: #0b0b0b;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+/* Encabezados */
+th {
+    background: #222;
+    padding: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #444;
+}
+
+/* Celdas */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+/* Alternancia de filas */
+tr:nth-child(even) {
+    background: #1a1a1a;
+}
+
+tr:nth-child(odd) {
+    background: #151515;
+}
+
+/* Hover */
+tr:hover {
+    background: rgba(108,92,231,0.25);
+    transition: 0.2s;
+}
+
+.btn-inicio {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 22px;
+    background: #6c5ce7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-inicio:hover {
+    background: #5a4ddb;
+    transform: scale(1.05);
+}
+
+</style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

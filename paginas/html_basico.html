@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>HTML Básico - Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<body>
+
+<h1>HTML Básico — Luz Alvarenga</h1>
+
+<div class="description">
+    Este es un ejemplo práctico del código HTML más básico que se utiliza para iniciar cualquier página web.
+    Incluye la estructura mínima indispensable: declaración del documento, etiquetas principales y contenido visible.
+</div>
+
+<h2 class="section-title">Ejemplo de código básico</h2>
+
+<div class="code-box">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="es"&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&lt;meta charset="UTF-8"&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;Mi Primera Página&lt;/title&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&lt;h1&gt;Hola Mundo&lt;/h1&gt;<br>
+&nbsp;&nbsp;&lt;p&gt;Este es un párrafo básico.&lt;/p&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+</div>
+
+<div class="tip-box">
+    <strong>💡 TIP:</strong>  
+    Siempre incluye <code>&lt;meta charset="UTF-8"&gt;</code> para evitar problemas con tildes y caracteres especiales.  
+    Usa títulos cortos y significativos, y un <code>&lt;h1&gt;</code> por página para mantener una estructura correcta.
+</div>
+
+<div style="margin-top:30px; text-align:center;">
+    <a class="btn-inicio" href="../index.html">Volver al Inicio</a>
+</div>
+<style>
+body {
+    font-family:'Poppins',sans-serif;
+    background:#0d0d0d;
+    color:#fff;
+    padding:20px;
+    line-height:1.6;
+}
+
+h1 {
+    text-align:center;
+    margin-top:20px;
+    font-weight:600;
+}
+
+.description {
+    max-width:800px;
+    margin:0 auto;
+    background:#141414;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.4);
+    font-size:1rem;
+    color:#dcdcdc;
+}
+
+.section-title {
+    margin-top:40px;
+    font-size:1.4rem;
+    font-weight:600;
+    border-left:5px solid #2b6ef6;
+    padding-left:10px;
+}
+
+.code-box {
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+    font-family:monospace;
+    white-space:pre-wrap;
+    text-align:left;
+    margin-top:10px;
+    border:1px solid #2b6ef6;
+}
+
+.tip-box {
+    background:#111;
+    border-left:5px solid #4ade80;
+    padding:15px;
+    border-radius:10px;
+    margin-top:25px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.btn-inicio {
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 25px;
+    background:#2b6ef6;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn-inicio:hover {
+    background:#1e4dbf;
+}
+</style>
+<script>
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

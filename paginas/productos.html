@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Productos de Tecnología • Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<h1>Productos de Tecnología</h1>
+
+<main class="container">
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Laptop Gamer">
+        <h3>Laptop Gamer</h3>
+        <p>Laptop Gaming 16GB RAM, SSD 512GB</p>
+        <p>Precio: $1200 | Cantidad: 5</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://www.proandroid.com/wp-content/uploads/2020/10/moviles-mucho-almacenamiento.png" alt="Smartphone">
+        <h3>Smartphone</h3>
+        <p>Teléfono Android con 128GB almacenamiento</p>
+        <p>Precio: $700 | Cantidad: 10</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71-voaFioVL._AC_SL1500_.jpg" alt="Auriculares Bluetooth">
+        <h3>Auriculares Bluetooth</h3>
+        <p>Inalámbricos, cancelación de ruido</p>
+        <p>Precio: $150 | Cantidad: 15</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://cdn.thewirecutter.com/wp-content/media/2023/10/smartwatches-2048px-2x1-1.jpg" alt="Smartwatch">
+        <h3>Smartwatch</h3>
+        <p>Reloj inteligente, monitoreo de salud</p>
+        <p>Precio: $250 | Cantidad: 8</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61Q7-rMGN6L._AC_SL1500_.jpg" alt="Tablet">
+        <h3>Tablet</h3>
+        <p>Tablet Android 10", 64GB almacenamiento</p>
+        <p>Precio: $350 | Cantidad: 12</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://9to5toys.com/wp-content/uploads/sites/5/2021/03/victsing-rgb-tkl-mechanical-keyboard.jpg?resize=1200" alt="Teclado mecánico">
+        <h3>Teclado Mecánico</h3>
+        <p>Teclado RGB mecánico para gaming</p>
+        <p>Precio: $120 | Cantidad: 20</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_931384-MLM44406696351_122020-F.jpg" alt="Mouse Gamer">
+        <h3>Mouse Gamer</h3>
+        <p>Mouse ergonómico con DPI ajustable</p>
+        <p>Precio: $60 | Cantidad: 25</p>
+    </div>
+
+    <div class="product-card">
+        <img src="https://i5.walmartimages.com/seo/KOORUI-27-inch-2K-QHD-144Hz-1ms-Curved-Gaming-Monitor-Adpitive-sync-Technology-100-sRGB-Computer-Monitor-HDMI-DisplayPort-Black-27E6QC_93b847e6-8a93-4c16-9b56-eedd8ffdedbc.b3425ad95282e33a836c360a74dcedef.jpeg" alt="Monitor 27''">
+        <h3>Monitor 27''</h3>
+        <p>Monitor Full HD, 144Hz, IPS</p>
+        <p>Precio: $300 | Cantidad: 7</p>
+    </div>
+
+</main>
+
+<div class="volver">
+    <a href="../index.html">🏠 Volver al inicio</a>
+</div>
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    justify-items: center;
+}
+
+/* Tarjeta de producto */
+.product-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+    max-width: 250px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.8);
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+}
+
+.product-card p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* Título general */
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+/* Footer / link volver */
+.volver {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.volver a {
+    text-decoration: none;
+    color: #fff;
+    background: #6c5ce7;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.volver a:hover { background: #4834d4; }
+</style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

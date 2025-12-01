@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Comentarios • Luz Alvarenga</title>
+  <meta name="author" content="Luz Alvarenga">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+
+<header class="site-header">
+  <div class="brand">
+    <a href="../index.html" class="logo">Social</a>
+    <span class="owner">Luz Alvarenga</span>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Comentarios</h1>
+  <p class="lead">Agrega tu comentario y da “me gusta” a los existentes.</p>
+
+  <!-- Formulario nuevo comentario -->
+  <div class="new-comment">
+    <h3>Agregar un comentario</h3>
+    <input type="text" id="newNombre" placeholder="Tema">
+    <textarea id="newTexto" rows="3" placeholder="Escribe tu comentario aquí"></textarea>
+    <button id="btnAgregar">Enviar comentario</button>
+  </div>
+
+  <!-- Lista de comentarios existentes -->
+  <section class="comment-list" id="commentList">
+
+    <article class="comment-card" data-id="comment-1">
+      <div class="avatar">T</div>
+      <h3>Tema: Tecnología</h3>
+      <p class="date">📅 28 de noviembre, 2025</p>
+      <p>La inteligencia artificial está transformando muchas industrias; ¿cuál crees que será el mayor cambio?</p>
+      <button class="like-btn" data-key="comment-1">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+    <article class="comment-card" data-id="comment-2">
+      <div class="avatar">M</div>
+      <h3>Tema: Medio Ambiente</h3>
+      <p class="date">📅 27 de noviembre, 2025</p>
+      <p>Pequeñas acciones locales pueden marcar la diferencia. ¿Qué campaña te gustaría ver en tu ciudad?</p>
+      <button class="like-btn" data-key="comment-2">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+    <article class="comment-card" data-id="comment-3">
+      <div class="avatar">C</div>
+      <h3>Tema: Cultura</h3>
+      <p class="date">📅 26 de noviembre, 2025</p>
+      <p>¿Cuál es la última exposición, libro o película que te inspiró?</p>
+      <button class="like-btn" data-key="comment-3">
+        ❤️ <span class="count">0</span>
+      </button>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="yearComentarios"></span> Luz Alvarenga — Comentarios</p>
+</footer>
+
+<div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+</div>
+
+<script src="../js/apis.js"></script>
+
+<script>
+  // Actualizar el año del footer
+  document.getElementById("yearComentarios").textContent = new Date().getFullYear();
+
+  // Agregar un nuevo comentario dinámicamente
+  document.getElementById("btnAgregar").addEventListener("click", () => {
+    const nombre = document.getElementById("newNombre").value.trim();
+    const texto = document.getElementById("newTexto").value.trim();
+
+    if (!nombre || !texto) {
+      alert("Por favor completa tu nombre y comentario.");
+      return;
+    }
+
+    const commentList = document.getElementById("commentList");
+    const newId = "comment-" + Date.now();
+    const avatar = nombre.charAt(0).toUpperCase();
+
+    const newCard = document.createElement("article");
+    newCard.classList.add("comment-card");
+    newCard.setAttribute("data-id", newId);
+    newCard.innerHTML = `
+      <div class="avatar">${avatar}</div>
+      <h3>Tema: ${nombre}</h3>
+      <p class="date">📅 ${new Date().toLocaleDateString()}</p>
+      <p>${texto}</p>
+      <button class="like-btn" data-key="${newId}">
+        ❤️ <span class="count">0</span>
+      </button>
+    `;
+
+    commentList.prepend(newCard);
+
+    // Reiniciar inputs
+    document.getElementById("newNombre").value = "";
+    document.getElementById("newTexto").value = "";
+
+    // Activar botón like del nuevo comentario
+    const likeBtn = newCard.querySelector(".like-btn");
+    likeBtn.addEventListener("click", () => {
+      const countSpan = likeBtn.querySelector(".count");
+      countSpan.textContent = parseInt(countSpan.textContent) + 1;
+    });
+  });
+
+  // Inicializar likes de comentarios existentes
+  document.querySelectorAll(".like-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const countSpan = btn.querySelector(".count");
+      countSpan.textContent = parseInt(countSpan.textContent) + 1;
+    });
+  });
+</script>
+
+<style>
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #f6f7f9;
+    color: #0f172a;
+    margin: 0;
+    padding: 0;
+  }
+
+  .site-header {
+    background: #2b6ef6;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  }
+
+  .site-header .brand .logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    margin-right: 10px;
+  }
+
+  .site-header .brand .owner {
+    font-weight: 400;
+    font-size: 1rem;
+    color: #e0e0e0;
+  }
+
+  main.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+  }
+
+  .lead {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin-bottom: 30px;
+  }
+
+  .comment-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+  }
+
+  .comment-card {
+    background: #ffffffd9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .comment-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  .comment-card .avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #2b6ef6;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .comment-card h3 {
+    font-size: 1.2rem;
+    margin: 5px 0;
+    color: #2b6ef6;
+  }
+
+  .comment-card .date {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 10px;
+  }
+
+  .comment-card p {
+    flex: 1;
+    margin-bottom: 15px;
+    color: #0f172a;
+  }
+
+  .like-btn {
+    padding: 8px 15px;
+    background: #2b6ef6;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .like-btn:hover {
+    background: #1e4fc1;
+    transform: scale(1.05);
+  }
+
+  .like-btn .count {
+    margin-left: 6px;
+    font-weight: 700;
+  }
+
+  /* Formulario de nuevo comentario */
+  .new-comment {
+    background: #ffffffd9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+  }
+
+  .new-comment h3 {
+    color: #2b6ef6;
+    margin-bottom: 15px;
+  }
+
+  .new-comment input, .new-comment textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .new-comment button {
+    background: #2b6ef6;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .new-comment button:hover {
+    background: #1e4fc1;
+  }
+
+  footer.site-footer {
+    background: #2b6ef6;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+  }
+
+  .volver {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .btn.ghost {
+    display: inline-block;
+    padding: 12px 25px;
+    background: transparent;
+    border: 2px solid #2b6ef6;
+    color: #2b6ef6;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .btn.ghost:hover {
+    background: #2b6ef6;
+    color: #fff;
+    transform: translateY(-2px);
+  }
+</style>
+
+</style>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+
+</body>
+</html>

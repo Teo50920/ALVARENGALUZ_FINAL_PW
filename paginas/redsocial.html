@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Red Social • Luz Alvarenga</title>
+  <meta name="author" content="Luz Alvarenga">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<header class="site-header">
+  <div class="brand">
+    <a href="../index.html" class="logo">Social</a>
+    <span class="owner">Luz Alvarenga</span>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Red Social</h1>
+  <p class="lead">Publicaciones con imagen, audio y video — todo con likes y comentarios.</p>
+
+  <section class="social-post">
+
+    <!-- IMAGEN -->
+    <article class="social-card" data-id="post-img">
+      <div class="user-info">
+        <div class="avatar">L</div>
+        <div>
+          <div class="user-name">Luz Alvarenga</div>
+          <div class="post-date">📅 28 de noviembre, 2025</div>
+        </div>
+      </div>
+      <h3>Publicación con imagen</h3>
+      <img src="../statics/images/redsocial1.jpg" class="social-media" alt="Imagen">
+      <button class="like-btn" data-key="post-img">
+        ❤️ <span class="count">0</span>
+      </button>
+
+      <div class="comments-section">
+        <div class="comment"><div class="avatar-comment">J</div> ¡Qué imagen tan inspiradora!</div>
+        <div class="comment"><div class="avatar-comment">M</div> Me encanta este post 👍</div>
+      </div>
+    </article>
+
+    <!-- AUDIO -->
+    <article class="social-card" data-id="post-audio">
+      <div class="user-info">
+        <div class="avatar">A</div>
+        <div>
+          <div class="user-name">Ana Torres</div>
+          <div class="post-date">📅 27 de noviembre, 2025</div>
+        </div>
+      </div>
+      <h3>Publicación con audio</h3>
+      <audio controls class="social-media">
+        <source src="../statics/audio/redsocial2.mp3" type="audio/mp3">
+      </audio>
+      <button class="like-btn" data-key="post-audio">
+        ❤️ <span class="count">0</span>
+      </button>
+
+      <div class="comments-section">
+        <div class="comment"><div class="avatar-comment">B</div> Me encantó el audio 🎶</div>
+      </div>
+    </article>
+
+    <!-- VIDEO -->
+    <article class="social-card" data-id="post-video">
+      <div class="user-info">
+        <div class="avatar">C</div>
+        <div>
+          <div class="user-name">Carlos Pérez</div>
+          <div class="post-date">📅 26 de noviembre, 2025</div>
+        </div>
+      </div>
+      <h3>Publicación con video</h3>
+      <video controls class="social-media">
+        <source src="../statics/video/redsocial3.mp4" type="video/mp4">
+      </video>
+      <button class="like-btn" data-key="post-video">
+        ❤️ <span class="count">0</span>
+      </button>
+
+      <div class="comments-section">
+        <div class="comment"><div class="avatar-comment">L</div> ¡Excelente video!</div>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="yearRed"></span> Luz Alvarenga — Red Social</p>
+</footer>
+
+<div class="volver">
+  <a href="../index.html">Volver al inicio</a>
+</div>
+
+<script src="../js/apis.js"></script>
+<script>
+  // Actualizar año del footer
+  document.getElementById("yearRed").textContent = new Date().getFullYear();
+
+  // Activar likes
+  document.querySelectorAll(".like-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const count = btn.querySelector(".count");
+      count.textContent = parseInt(count.textContent) + 1;
+    });
+  });
+</script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .site-header {
+      background: #2b6ef6;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+    }
+
+    .site-header .brand .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    .site-header .brand .owner {
+      font-weight: 400;
+      font-size: 1rem;
+      color: #e0e0e0;
+    }
+
+    main.container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #0ff;
+      text-shadow: 0 0 8px #0ff;
+    }
+
+    .lead {
+      text-align: center;
+      color: #6b7280;
+      margin-bottom: 30px;
+    }
+
+    .social-post {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .social-card {
+      background: #111;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .social-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.8);
+    }
+
+    .social-card .user-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #2b6ef6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    .user-name {
+      font-weight: 600;
+      color: #0ff;
+    }
+
+    .post-date {
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .social-media {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 12px;
+      outline: none;
+      background: #000;
+      align-self: center;
+    }
+
+    .like-btn {
+      background: #ff6b81;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .like-btn:hover {
+      transform: scale(1.05);
+      background: #ff4757;
+    }
+
+    .like-btn .count {
+      font-weight: 700;
+    }
+
+    .comments-section {
+      margin-top: 15px;
+      padding-top: 10px;
+      border-top: 1px solid #2b6ef6;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .comment {
+      font-size: 0.9rem;
+      color: #ccc;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .comment .avatar-comment {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #ff6b81;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .volver {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .volver a {
+      text-decoration: none;
+      color: #fff;
+      background: #6c5ce7;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .volver a:hover { background: #4834d4; }
+
+    @media(max-width:600px){
+      .social-media { max-width: 100%; }
+    }
+  </style>
+  <script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

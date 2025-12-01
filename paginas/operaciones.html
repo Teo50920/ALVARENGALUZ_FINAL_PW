@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Operaciones • Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="page">
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<main class="container">
+  <h1 class="form-title">Operaciones</h1>
+
+  <form id="formOperaciones" class="formulario">
+    <label for="num1">Número 1</label>
+    <input type="number" id="num1" name="num1" required>
+
+    <label for="num2">Número 2</label>
+    <input type="number" id="num2" name="num2" required>
+
+    <label for="operacion">Operación</label>
+    <select id="operacion" name="operacion" required>
+      <option value="sumar">Sumar</option>
+      <option value="restar">Restar</option>
+      <option value="multiplicar">Multiplicar</option>
+      <option value="dividir">Dividir</option>
+    </select>
+  </form>
+  
+  <div id="resultadoOperacion" class="resultado-box">
+    El resultado aparecerá aquí.
+  </div>
+
+  <div class="volver">
+    <a href="../index.html" class="btn ghost">Volver al inicio</a>
+  </div>
+</main>
+
+<script>
+  function esNumeroValido(n) {
+      return !isNaN(n) && n !== '';
+  }
+
+  const num1El = document.getElementById("num1");
+  const num2El = document.getElementById("num2");
+  const opEl = document.getElementById("operacion");
+  const resultadoEl = document.getElementById("resultadoOperacion");
+
+  function calcular() {
+      const n1 = num1El.value;
+      const n2 = num2El.value;
+      const op = opEl.value;
+
+      if (!esNumeroValido(n1) || !esNumeroValido(n2)) {
+          resultadoEl.innerText = '📊 Resultado: Entrada inválida.';
+          resultadoEl.classList.remove("actualizado");
+          return;
+      }
+
+      const num1 = parseFloat(n1);
+      const num2 = parseFloat(n2);
+      let resultado;
+
+      switch(op) {
+          case "sumar":
+              resultado = num1 + num2;
+              break;
+          case "restar":
+              resultado = num1 - num2;
+              break;
+          case "multiplicar":
+              resultado = num1 * num2;
+              break;
+          case "dividir":
+              if(num2 === 0){
+                  resultadoEl.innerText = "❌ No se puede dividir entre 0";
+                  resultadoEl.classList.remove("actualizado");
+                  return;
+              }
+              resultado = num1 / num2;
+              break;
+          default:
+              resultado = "Operación no válida";
+      }
+
+      resultadoEl.innerText = `📊 Resultado: ${resultado}`;
+      resultadoEl.classList.add("actualizado");
+  }
+
+  // Actualiza automáticamente
+  num1El.addEventListener("input", calcular);
+  num2El.addEventListener("input", calcular);
+  opEl.addEventListener("change", calcular);
+</script>
+
+<style>
+  .resultado-box {
+    margin-top: 20px;
+    padding: 10px;
+    background: #2b2b2b; /* fondo oscuro para mejor contraste */
+    color: #ffffff; /* texto blanco */
+    border-radius: 6px;
+    border: 2px solid #2b6ef6;
+    font-weight: bold;
+    font-size: 16px; /* más compacto */
+    text-align: center;
+    min-height: 30px;
+    transition: background 0.3s, color 0.3s;
+  }
+  .resultado-box.actualizado {
+    background: #1e3a8a; /* azul más vivo al actualizar */
+    color: #ffffff;
+  }
+
+  input, select {
+    padding: 8px;
+    font-size: 16px;
+    width: 100%;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+</style>
+<script>
+/* === SCRIPT PARA MOSTRAR / OCULTAR MENÚ === */
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>

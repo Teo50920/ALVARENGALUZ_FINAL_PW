@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal Proyecto - Luz Alvarenga</title>
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+<body>
+
+<header>
+<h1>Portal de Formularios y Multimedia - Luz Alvarenga</h1>
+<p style="color:var(--muted); margin-top:5px;">Accede a todos los formularios, menús, multimedia y herramientas del proyecto</p>
+
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <!-- Menús -->
+<div class="submenu-toggle">Menús:</div>
+<div class="submenu">
+    <a href="paginas/menu1.html">Menú 1</a>
+    <a href="paginas/menu2.html">Menú 2</a>
+    <a href="paginas/menu3.html">Menú 3</a>
+</div>
+
+<!-- Formularios -->
+<div class="submenu-toggle">Formularios:</div>
+<div class="submenu">
+    <a href="paginas/matriculacion.html">Inscripción</a>
+    <a href="paginas/prueba.html">Examen / Prueba</a>
+    <a href="paginas/productos.html">Productos</a>
+    <a href="paginas/operaciones.html">Operaciones</a>
+    <a href="paginas/html_basico.html">Html Básico</a>
+    <a href="paginas/paises.html">Países</a>
+</div>
+
+<!-- Multimedia -->
+<div class="submenu-toggle">Multimedia:</div>
+<div class="submenu">
+    <a href="paginas/multimedia1.html">Mapas</a>
+    <a href="paginas/multimedia2.html">YouTube</a>
+    <a href="paginas/multimedia3.html">MP4 / Audio</a>
+    <a href="paginas/imagenes.html">Imágenes</a>
+    <a href="paginas/galeria.html">Galería</a>
+</div>
+
+<!-- Social -->
+<div class="submenu-toggle">Social:</div>
+<div class="submenu">
+    <a href="paginas/comentarios.html">Comentarios</a>
+    <a href="paginas/noticias.html">Noticias</a>
+    <a href="paginas/redsocial.html">Red Social</a>
+</div>
+
+<!-- Banco -->
+<div class="submenu-toggle">Banco:</div>
+<div class="submenu">
+    <a href="paginas/banco_tabla.html">Tabla de Transacciones</a>
+    <a href="paginas/banco_miembros.html">Miembros</a>
+</div>
+
+<!-- Clima -->
+<div class="submenu-toggle">Clima:</div>
+<div class="submenu">
+    <a href="paginas/clima.html">Clima - Paraguay</a>
+</div>
+
+<!-- Apis -->
+<div class="submenu-toggle">Apis:</div>
+<div class="submenu">
+    <a href="paginas/criptomonedas.html">CriptoMonedas</a>
+    <a href="paginas/pokemon.html">Pokemón</a>
+    <a href="paginas/rick_morty.html">Rick y Morty</a>
+</div>
+
+</div>
+
+
+
+</header>
+
+<!-- Modal saludo -->
+<div id="modal-saludo">
+    <div class="content">
+        <h2>Bienvenido al portal</h2>
+        <p>Por favor ingresa tu nombre, apellido y edad para personalizar tu experiencia.</p>
+        <input type="text" id="nombreInput" placeholder="Nombre" style="padding:8px 10px; border-radius:8px; border:none; margin-bottom:10px; width:80%; max-width:300px;"><br>
+        <input type="text" id="apellidoInput" placeholder="Apellido" style="padding:8px 10px; border-radius:8px; border:none; margin-bottom:10px; width:80%; max-width:300px;"><br>
+        <input type="number" id="edadInput" placeholder="Edad" style="padding:8px 10px; border-radius:8px; border:none; margin-bottom:15px; width:80%; max-width:300px;"><br>
+        <button id="btnSaludo">¡Enviar!</button>
+    </div>
+</div>
+
+<section id="descripcion-general" style="padding:25px; text-align:center; max-width:900px; margin:0 auto; color:var(--muted);">
+    <h2 style="color:var(--text); margin-bottom:10px;">Descripción General del Sitio</h2>
+    <p>
+        Este portal reúne todos los formularios, secciones multimedia, menús interactivos, consultas,
+        APIs y herramientas desarrolladas en el proyecto de Luz Alvarenga.  
+        Su objetivo es centralizar cada práctica, de forma ordenada y accesible desde un único lugar.
+    </p>
+
+    <h3 style="color:var(--text); margin-top:25px;">¿Qué contiene cada menú del portal?</h3>
+    
+    <div style="text-align:left; margin-top:15px; line-height:1.6;">
+
+        <p><strong style="color:var(--text);">• Menú 1, Menú 2 y Menú 3:</strong>  
+        Secciones de navegación con distintos estilos visuales: tarjetas dinámicas, diseño neón
+        y un menú minimalista. Cada uno muestra diferentes formas de presentar opciones interactivas.</p>
+
+        <p><strong style="color:var(--text);">• Inscripción:</strong>  
+        Formulario para registrar estudiantes con campos de datos personales.</p>
+
+        <p><strong style="color:var(--text);">• Examen / Prueba:</strong>  
+        Evaluación o cuestionario interactivo de informática.</p>
+
+        <p><strong style="color:var(--text);">• Productos:</strong>  
+        Formulario para agregar, gestionar y visualizar diferentes productos.</p>
+
+        <p><strong style="color:var(--text);">• Operaciones:</strong>  
+        Herramienta interactiva para realizar operaciones matemáticas básicas.</p>
+
+        <p><strong style="color:var(--text);">• HTML Básico:</strong>  
+        Explicación introductoria sobre elementos esenciales de HTML.</p>
+
+        <p><strong style="color:var(--text);">• Países:</strong>  
+        Lista detallada de países con información adicional.</p>
+
+        <p><strong style="color:var(--text);">• Multimedia 1, 2 y 3:</strong>  
+            – <strong>Mapas:</strong> integración de mapas interactivos.  
+            – <strong>YouTube:</strong> reproducción de videos embebidos.  
+            – <strong>MP4 / Audio:</strong> reproductores de video y audio locales.</p>
+
+        <p><strong style="color:var(--text);">• Imágenes y Galería:</strong>  
+        Colecciones y presentaciones visuales de imágenes.</p>
+
+        <p><strong style="color:var(--text);">• Comentarios:</strong>  
+        Sección para enviar opiniones o mensajes dentro del proyecto.</p>
+
+        <p><strong style="color:var(--text);">• Noticias:</strong>  
+        Módulo con noticias actualizadas.</p>
+
+        <p><strong style="color:var(--text);">• Red Social:</strong>  
+        Mini red social estilo timeline donde se pueden compartir publicaciones.</p>
+
+        <p><strong style="color:var(--text);">• Banco – Tabla:</strong>  
+        Visualización de movimientos bancarios.</p>
+
+        <p><strong style="color:var(--text);">• Banco – Miembros:</strong>  
+        Lista de clientes o miembros registrados en el sistema.</p>
+
+        <p><strong style="color:var(--text);">• Clima:</strong>  
+        Consulta del clima actual en Paraguay usando datos online.</p>
+
+        <p><strong style="color:var(--text);">• APIs (Criptomonedas, Pokémon, Rick y Morty):</strong>  
+            – Consulta en tiempo real de valores y monedas digitales.  
+            – Búsqueda e información de personajes Pokémon.  
+            – Visualización de personajes y datos de Rick & Morty.</p>
+
+    </div>
+</section>
+
+<main>
+  <!-- Tarjetas -->
+<a href="paginas/menu1.html" class="card-link" title="Secciones interactivas tipo tarjeta">
+    Menú 1
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Menú Estilo Tarjetas</p>
+    <img src="statics/images/menu.png" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/menu2.html" class="card-link" title="Secciones interactivas estilo neón">
+    Menú 2
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Menú Estilo Neón</p>
+    <img src="statics/images/menu2.png" alt="Menú 2" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/menu3.html" class="card-link" title="Secciones interactivas minimalistas">
+    Menú 3
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Menú Estilo Minimalista</p>
+    <img src="statics/images/menu3.png" alt="Menú 3" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/matriculacion.html" class="card-link" title="Formulario de inscripción de estudiantes">
+    Inscripción
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Registro de alumnos</p>
+    <img src="statics/images/inscripcion.png" alt="Inscripción" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/prueba.html" class="card-link" title="Examen de informática">
+    Examen / Prueba
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Evaluación informática</p>
+    <img src="statics/images/prueba.png" alt="Examen / Prueba" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/productos.html" class="card-link" title="Formulario para agregar productos">
+    Productos
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Gestión de productos</p>
+    <img src="statics/images/productos.png" alt="Productos" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/operaciones.html" class="card-link" title="Realiza operaciones matemáticas">
+    Operaciones
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Cálculos matemáticos</p>
+    <img src="statics/images/operadores.png" alt="Operaciones" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/multimedia1.html" class="card-link" title="Mapa interactivo">
+    Multimedia 1 - Mapas
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Mapas interactivos</p>
+    <img src="statics/images/multimedia1.png" alt="Mapas" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/multimedia2.html" class="card-link" title="Videos de YouTube integrados">
+    Multimedia 2 - YouTube
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Videos integrados.</p>
+    <img src="statics/images/multimedia2.png" alt="YouTube" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/multimedia3.html" class="card-link" title="MP4 y Audio">
+    Multimedia 3 - MP4 / Audio
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Audio y video MP4</p>
+    <img src="statics/images/multimedia3.png" alt="MP4 / Audio" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/comentarios.html" class="card-link" title="Sección de comentarios">
+    Comentarios
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Opiniones y mensajes</p>
+    <img src="statics/images/comentarios.png" alt="Comentarios" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/noticias.html" class="card-link" title="Noticias del proyecto">
+    Noticias
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Noticias del día a día</p>
+    <img src="statics/images/noticias.png" alt="Noticias" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/redsocial.html" class="card-link" title="Red social">
+    Red Social
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Interacción social</p>
+    <img src="statics/images/redes-sociales.png" alt="Red Social" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/banco_tabla.html" class="card-link" title="Transacciones del banco">
+    Banco - Tabla
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Movimientos bancarios</p>
+    <img src="statics/images/bancotablas.png" alt="Banco - Tabla" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/banco_miembros.html" class="card-link" title="Miembros del banco">
+    Banco - Miembros
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Lista de miembros</p>
+    <img src="statics/images/bancomiembros.png" alt="Banco - Miembros" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/clima.html" class="card-link" title="Clima de Paraguay">
+    Clima - Paraguay
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Estado del clima</p>
+    <img src="statics/images/clima.png" alt="Clima" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/criptomonedas.html" class="card-link" title="CriptoMonedas">
+    CriptoMonedas
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Valores cripto</p>
+    <img src="statics/images/criptomoneda.png" alt="CriptoMonedas" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/galeria.html" class="card-link" title="Galería">
+    Galería
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Colección de imágenes</p>
+    <img src="statics/images/galeria.png" alt="Galería" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/html_basico.html" class="card-link" title="Html Básico">
+    Html Básico
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Conceptos iniciales Html</p>
+    <img src="statics/images/codigo-html.png" alt="Html Básico" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/imagenes.html" class="card-link" title="imagenes">
+    Imágenes
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Galería visual</p>
+    <img src="statics/images/fotos.png" alt="Imágenes" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/paises.html" class="card-link" title="paises">
+    Países
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Listado de países</p>
+    <img src="statics/images/paises.png" alt="Países" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/pokemon.html" class="card-link" title="pokemon">
+    Pokemón
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Personajes Pokémon</p>
+    <img src="statics/images/pokemon-ir.png" alt="Pokemón" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+<a href="paginas/rick_morty.html" class="card-link" title="Rick y Morti">
+    Rick y Morty
+    <p style="text-align:center; font-size:12px; margin:4px 0;">Personajes Rick y Morty</p>
+    <img src="statics/images/Rick-And-Morty-PNG-Image.png" alt="Rick y Morty" style="width:50px; height:50px; margin-top:10px; display:block; margin-left:auto; margin-right:auto;">
+</a>
+
+</main>
+
+
+<footer>
+<p>© 2025 Luz Alvarenga — Proyecto completo de formularios y multimedia</p>
+</footer>
+
+<script src="js/bienvenida.js"></script>
+<script src="js/edad.js"></script>
+
+<script>
+
+// Animación tarjetas
+window.addEventListener('load', () => {
+    const cards = document.querySelectorAll('.card-link');
+    cards.forEach((card, i) => {
+        setTimeout(() => { card.classList.add('show'); }, i*100);
+    });
+});
+</script>
+
+<style>
+:root {
+    --bg: #0f1115;
+    --card: #1a1a1a;
+    --accent: #6c5ce7;
+    --text: #fff;
+    --muted: #aaa;
+}
+
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* Header */
+header {
+    background:var(--card);
+    padding:20px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.5);
+    position:relative;
+}
+header h1 { margin:0; font-size:2rem; }
+
+/* Saludo Modal */
+#modal-saludo {
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.85);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    visibility:hidden;
+    transition:0.5s;
+    z-index:200;
+}
+#modal-saludo.active {
+    opacity:1;
+    visibility:visible;
+}
+#modal-saludo .content {
+    background:var(--card);
+    padding:30px 40px;
+    border-radius:20px;
+    text-align:center;
+    max-width:500px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.7);
+    animation:slideDown 0.6s ease;
+}
+#modal-saludo h2 { margin-bottom:15px; }
+#modal-saludo p { color:var(--muted); margin-bottom:20px; }
+#modal-saludo button {
+    padding:10px 25px;
+    border:none;
+    border-radius:10px;
+    background:var(--accent);
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+#modal-saludo button:hover { background:#4834d4; }
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity:0; }
+    to { transform: translateY(0); opacity:1; }
+}
+
+/* Main cards */
+main {
+    flex:1;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    justify-items:center;
+}
+
+/* Card styling */
+.card-link {
+    background:var(--card);
+    padding:20px;
+    border-radius:12px;
+    width:100%;
+    max-width:250px;
+    text-align:center;
+    text-decoration:none;
+    color:var(--text);
+    font-weight:600;
+    box-shadow:0 6px 15px rgba(0,0,0,0.5);
+    transition:0.4s;
+    transform:translateY(50px);
+    opacity:0;
+}
+.card-link.show {
+    transform:translateY(0);
+    opacity:1;
+}
+.card-link:hover {
+    background:var(--accent);
+    color:#fff;
+    transform:translateY(-4px);
+}
+
+/* Footer */
+footer {
+    text-align:center;
+    padding:15px;
+    background:var(--card);
+    color:var(--muted);
+    font-size:0.9rem;
+    box-shadow:0 -4px 12px rgba(0,0,0,0.5);
+}
+
+/* Responsive: muestra toggle en móvil */
+@media(max-width:768px){
+    main { grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); }
+    .menu-toggle { display:flex; }
+}
+
+</style>
+<script>
+// === ABRIR / CERRAR MENÚ PRINCIPAL ===
+const menuToggle = document.getElementById("menu-toggle");
+const navDropdown = document.getElementById("nav-dropdown");
+
+menuToggle.addEventListener("click", () => {
+    navDropdown.classList.toggle("nav-show");
+});
+
+// === ABRIR / CERRAR SUBMENÚS ===
+const toggles = document.querySelectorAll(".submenu-toggle");
+
+toggles.forEach((toggle) => {
+    toggle.addEventListener("click", () => {
+
+        const submenu = toggle.nextElementSibling;
+
+        // Cerrar otros submenús
+        document.querySelectorAll(".submenu").forEach(s => {
+            if (s !== submenu) s.classList.remove("open");
+        });
+
+        document.querySelectorAll(".submenu-toggle").forEach(t => {
+            if (t !== toggle) t.classList.remove("active");
+        });
+
+        // Abrir/cerrar el seleccionado
+        submenu.classList.toggle("open");
+        toggle.classList.toggle("active");
+    });
+});
+</script>
+
+<div id="modal-saludo" style="opacity:0; visibility:hidden;">
+
+</body>
+</html>

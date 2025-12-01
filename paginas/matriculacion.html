@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Matriculación - Luz Alvarenga</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body class="page">
+<!-- === BOTÓN HAMBURGUESA === -->
+<div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- === MENÚ DESPLEGABLE === -->
+<div class="nav-dropdown" id="nav-dropdown">
+    <strong>Menús:</strong>
+    <a href="menu1.html">Menú 1</a>
+    <a href="menu2.html">Menú 2</a>
+    <a href="menu3.html">Menú 3</a>
+
+    <strong>Formularios:</strong>
+    <a href="matriculacion.html">Inscripción</a>
+    <a href="prueba.html">Examen / Prueba</a>
+    <a href="productos.html">Productos</a>
+    <a href="operaciones.html">Operaciones</a>
+    <a href="html_basico.html">Html Básico</a>
+    <a href="paises.html">Países</a>
+
+    <strong>Multimedia:</strong>
+    <a href="multimedia1.html">Mapas</a>
+    <a href="multimedia2.html">YouTube</a>
+    <a href="multimedia3.html">MP4 / Audio</a>
+    <a href="imagenes.html">Imágenes</a>
+    <a href="galeria.html">Galería</a>
+
+    <strong>Social:</strong>
+    <a href="comentarios.html">Comentarios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="redsocial.html">Red Social</a>
+
+    <strong>Banco:</strong>
+    <a href="banco_tabla.html">Tabla de Transacciones</a>
+    <a href="banco_miembros.html">Miembros</a>
+
+    <strong>Clima:</strong>
+    <a href="clima.html">Clima - Paraguay</a>
+
+    <strong>Apis:</strong>
+    <a href="criptomonedas.html">CriptoMonedas</a>
+    <a href="pokemon.html">Pokemón</a>
+    <a href="rick_morty.html">Rick y Morty</a>
+</div>
+<main class="container">
+  <div class="glass">
+      <h1 class="form-title">SIGN UP</h1>
+
+      <form id="formInscripcion" class="formulario">
+        <label for="first_name">First Name</label>
+        <input id="first_name" name="first_name" type="text" placeholder="Tu nombre" required>
+
+        <label for="last_name">Last Name</label>
+        <input id="last_name" name="last_name" type="text" placeholder="Tu apellido" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+
+        <fieldset class="course-fieldset">
+          <legend>Course</legend>
+          <label><input type="radio" name="course" value="Python" required> Python</label>
+          <label><input type="radio" name="course" value="Java"> Java</label>
+          <label><input type="radio" name="course" value="SQL"> SQL</label>
+          <label><input type="radio" name="course" value="CSS"> CSS</label>
+        </fieldset>
+
+        <button type="submit" class="btn gradient">SIGN UP</button>
+      </form>
+
+      <div class="volver">
+        <a href="../index.html" class="btn ghost">Volver al inicio</a>
+      </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="../js/formulario_matriculacion.js"></script>
+
+<style>
+/* Estilos específicos para este formulario */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.glass {
+    background: rgba(255,255,255,0.05);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+.glass img.hero {
+    max-width: 150px;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: 500;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 15px;
+}
+
+.course-fieldset {
+    margin-bottom: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: left;
+}
+
+.course-fieldset legend {
+    padding: 0 5px;
+    font-weight: 600;
+}
+
+.course-fieldset label {
+    display: block;
+    margin: 5px 0;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Volver al inicio */
+.volver {
+    margin-top: 15px;
+}
+</style>
+<script>
+const toggle = document.getElementById("menu-toggle");
+const dropdown = document.getElementById("nav-dropdown");
+
+toggle.addEventListener("click", () => {
+    dropdown.classList.toggle("nav-show");
+});
+</script>
+</body>
+</html>
